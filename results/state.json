@@ -1,0 +1,32 @@
+{
+  "qdrant": {
+    "engine": "qd-int8",
+    "build": {},
+    "metrics": {
+      "load_s": 29.2,
+      "build_s": 30.1,
+      "disk_mb": 402.0,
+      "live_rows": 95000,
+      "indexed": 95000,
+      "segments": 2,
+      "status": "green",
+      "mem_mb": 564.8
+    },
+    "ts": "2026-12-07 20:26:35"
+  },
+  "pg": {
+    "engine": "pg-halfvec",
+    "build": {},
+    "metrics": {
+      "load_s": 0.0,
+      "build_s": 124.9,
+      "plan_uses_index": true,
+      "table_mb": 380.8,
+      "index_mb": 185.6,
+      "live_rows": 95000,
+      "dead_rows": 0,
+      "mem_mb": 975.8
+    },
+    "ts": "2026-12-07 20:31:21"
+  }
+}
